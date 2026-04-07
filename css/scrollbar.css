@@ -1,0 +1,42 @@
+/* CUSTOM SCROLLBAR */
+
+/* Chrome, Edge, Safari */
+::-webkit-scrollbar {
+    width: 20px;
+}
+
+::-webkit-scrollbar-button {
+    display: none;
+}
+
+::-webkit-scrollbar-track {
+    background: linear-gradient(to bottom, rgba(2, 4, 11, 0.6), rgba(0, 246, 255, 0.08));
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(135deg, #00F6FF, #05FFA7);
+    border-radius: 10px;
+    border: 3px solid transparent;
+    background-clip: padding-box;
+    transition: all 0.3s ease;
+    box-shadow: 0 0 20px rgba(0, 246, 255, 0.3);
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(135deg, #00F6FF, #05FFA7);
+    box-shadow: 0 0 30px rgba(0, 246, 255, 0.6), inset 0 0 10px rgba(0, 246, 255, 0.2);
+    border: 2px solid rgba(0, 246, 255, 0.5);
+    background-clip: padding-box;
+}
+
+/* Firefox */
+* {
+    scrollbar-color: #00F6FF rgba(2, 4, 11, 0.6);
+    scrollbar-width: auto;
+}
+
+/* Smooth scroll behavior */
+html {
+    scroll-behavior: smooth;
+}

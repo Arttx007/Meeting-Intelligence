@@ -1,0 +1,78 @@
+body {
+    background: #02040B;
+}
+
+.site-header {
+    backdrop-filter: blur(20px);
+    background: rgba(2, 4, 11, 0.85);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.section-dark {
+    background: radial-gradient(circle at top, rgba(0, 220, 255, 0.06), transparent 35%),
+                radial-gradient(circle at bottom, rgba(0, 255, 136, 0.04), transparent 20%),
+                #02040B;
+}
+
+.hero {
+    position: relative;
+    overflow: hidden;
+    background: radial-gradient(circle at top left, rgba(0, 246, 255, 0.14), transparent 25%),
+                radial-gradient(circle at bottom right, rgba(5, 255, 167, 0.08), transparent 30%),
+                #02040B;
+}
+
+.usecase-card,
+.benefit-card,
+.feature-card,
+.tech-card,
+.step-card,
+.price-card,
+.testimonial-card {
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.benefits-panel {
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.10);
+}
+
+.benefit-line {
+    background: rgba(0, 0, 0, 0.32);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.step-badge {
+    background: linear-gradient(135deg, #00F6FF, #05FFA7);
+    box-shadow: 0 20px 40px rgba(0, 246, 255, 0.18);
+}
+
+.panel-frame {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.price-card-featured {
+    box-shadow: 0 30px 80px rgba(0, 246, 255, 0.2);
+}
+
+.author-badge,
+.benefit-mark {
+    background: linear-gradient(135deg, #05FFA7, #00F6FF);
+}
+
+.section-cta-footer {
+    background: linear-gradient(135deg, rgba(0, 255, 136, 0.1), rgba(0, 246, 255, 0.05));
+}
+
+.cta-footer,
+.panel-frame,
+.feature-card,
+.usecase-card,
+.benefit-card,
+.step-card,
+.price-card,
+.testimonial-card {
+    backdrop-filter: blur(12px);
+}

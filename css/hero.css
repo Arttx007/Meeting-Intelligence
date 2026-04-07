@@ -1,0 +1,84 @@
+.hero {
+    min-height: calc(100vh - 80px);
+    display: flex;
+    align-items: center;
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 40px;
+    align-items: center;
+    text-align: center;
+}
+
+.hero-copy {
+    max-width: 760px;
+    margin: 0 auto;
+}
+
+.hero-copy.hero-copy-center {
+    display: grid;
+    gap: 24px;
+    justify-items: center;
+}
+
+.hero-actions.hero-actions-center {
+    justify-content: center;
+}
+
+.hero-download-link {
+    color: #A4B3C1;
+    margin-top: 12px;
+    display: inline-block;
+    font-size: 0.95rem;
+}
+
+.eyebrow {
+    display: inline-block;
+    color: #05FFA7;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.2em;
+    margin-bottom: 24px;
+}
+
+.hero h1 {
+    font-size: clamp(3rem, 4vw, 5.4rem);
+    line-height: 1.02;
+    letter-spacing: -0.05em;
+    margin-bottom: 24px;
+}
+
+.hero h1 span {
+    color: #05FFA7;
+}
+
+.hero p {
+    max-width: 560px;
+    color: #CAD5E3;
+    line-height: 1.8;
+    margin-bottom: 32px;
+    font-size: 1rem;
+}
+
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-bottom: 28px;
+}
+
+.hero-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+    color: #9CA3AF;
+    font-size: 0.95rem;
+}
+
+.hero h1 span {
+    display: block;
+    color: #00F6FF;
+    text-shadow: 0 0 28px rgba(0, 246, 255, 0.4);
+}
